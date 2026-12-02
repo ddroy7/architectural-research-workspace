@@ -1,0 +1,54 @@
+# Everything a running copy creates next to the code: never commit it
+/Data/
+/Backups/
+/Exports/
+/Logs/
+/storage.json
+/Atlas builds/
+/CV Import/
+/Cover Inventory/
+*.db
+*.db-wal
+*.db-shm
+*.sqlite
+*.sqlite3
+session.key
+
+# Secrets and local settings
+.env
+.env.*
+*.pem
+*.key
+*.p12
+credentials*.json
+auth.json
+.claude/
+.vscode/
+.idea/
+
+# Personal and project material (this repository holds code and fictional demo data only)
+*.ai
+*.indd
+*.idml
+*.psd
+*.xlsx
+*.docx
+*.pptx
+*.pdf
+!Application/web/dist/**/*.pdf
+
+# Build and tool output
+node_modules/
+Application/web/public/pdfjs/
+__pycache__/
+*.pyc
+.pytest_cache/
+*.log
+tmp/
+.cache/
+
+# Operating system files
+.DS_Store
+._*
+Thumbs.db
+Icon?
